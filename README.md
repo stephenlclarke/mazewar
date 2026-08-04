@@ -1,6 +1,14 @@
 # Mazewar
 
 <!-- markdownlint-disable MD013 -->
+<!-- markdownlint-disable MD033 -->
+<p>
+  <img align="left" hspace="20" src="docs/images/mazewar-icon.png"
+    width="147" alt="Mazewar project icon: a neon first-person maze arena" />
+</p>
+<br clear="left" />
+<!-- markdownlint-enable MD033 -->
+
 [![CI](https://github.com/stephenlclarke/mazewar/actions/workflows/ci.yml/badge.svg)](https://github.com/stephenlclarke/mazewar/actions/workflows/ci.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=bugs)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
@@ -43,6 +51,15 @@ The app captures the original movement keys whenever its window is frontmost; th
 `Command-Q` is the macOS equivalent of the historical `Q` exit key. Firing immediately costs one point. A shot delivered after one second costs the target five points and respawns them; a confirmed hit leaves the shooter ten points ahead overall.
 
 Start a Nearby Session to use local peer discovery. Peers exchange position, shot, and hit messages, while preserving the legacy game's delayed shot resolution. The app deliberately does not attempt to interoperate with the historical UDP protocol retained under `original/`.
+
+## Documentation
+
+The [DocC developer documentation][mazewar-docs] covers arena geometry,
+movement, viewpoints, scoring, keyboard controls, and peer-message models.
+
+[mazewar-docs]: https://stephenlclarke.github.io/projects/mazewar/
+
+Build the same static documentation locally with `make docs`.
 
 ## Quality workflow
 

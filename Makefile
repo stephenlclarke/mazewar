@@ -3,8 +3,10 @@ SHELL := /bin/bash
 PYTHON ?= python3
 SWIFT_LLVM_COV ?= $(shell xcrun --find llvm-cov 2>/dev/null)
 SWIFT_COVERAGE_MIN ?= 85
+DOCS_OUTPUT ?= .build/docc-site
+DOCS_BASE_PATH ?= projects/mazewar
 
-.PHONY: build test coverage coverage-check sonar sonar-scan ci
+.PHONY: build test coverage coverage-check sonar sonar-scan ci docs serve-docs
 
 build:
 	swift build
@@ -34,3 +36,9 @@ sonar-scan:
 	SONAR_TOKEN="$$sonar_token" sonar-scanner
 
 ci: coverage-check
+
+docs:
+	./scripts/make-docs.sh "$(DOCS_OUTPUT)" "$(DOCS_BASE_PATH)"
+
+serve-docs: docs
+	python3 -m http.server 8000 --directory "$(DOCS_OUTPUT)"
