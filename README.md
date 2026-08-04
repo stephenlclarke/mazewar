@@ -1,26 +1,24 @@
 # Mazewar
 
-<!-- markdownlint-disable MD013 -->
-<!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD013 MD033 -->
 <p>
-  <img align="left" hspace="20" src="docs/images/mazewar-icon.png"
-    width="147" alt="Mazewar project icon: a neon first-person maze arena" />
+  <img align="left" hspace="20" src="docs/images/mazewar-icon.png" width="147" alt="Mazewar project icon: a neon first-person maze arena" />
+  <a href="https://github.com/stephenlclarke/mazewar/actions/workflows/ci.yml?query=branch%3Amain"><img alt="CI" src="https://github.com/stephenlclarke/mazewar/actions/workflows/ci.yml/badge.svg?branch=main" /></a>
+  <a href="https://github.com/stephenlclarke/mazewar/actions/workflows/codeql.yml?query=branch%3Amain"><img alt="CodeQL" src="https://github.com/stephenlclarke/mazewar/actions/workflows/codeql.yml/badge.svg?branch=main" /></a>
+  <a href="https://github.com/stephenlclarke/mazewar/actions/workflows/docs.yml?query=branch%3Amain"><img alt="Documentation" src="https://github.com/stephenlclarke/mazewar/actions/workflows/docs.yml/badge.svg?branch=main" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar"><img alt="Quality Gate Status" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&amp;metric=alert_status" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar"><img alt="Coverage" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&amp;metric=coverage" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar"><img alt="Bugs" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&amp;metric=bugs" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar"><img alt="Code Smells" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&amp;metric=code_smells" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar"><img alt="Security Rating" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&amp;metric=security_rating" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar"><img alt="Maintainability Rating" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&amp;metric=sqale_rating" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar"><img alt="Duplicated Lines" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&amp;metric=duplicated_lines_density" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar"><img alt="Lines of Code" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&amp;metric=ncloc" /></a>
+  <img alt="Repo Visitors" src="https://visitor-badge.laobi.icu/badge?page_id=stephenlclarke.mazewar" />
 </p>
 <br clear="left" />
+<br>
 <!-- markdownlint-enable MD033 -->
-
-[![CI](https://github.com/stephenlclarke/mazewar/actions/workflows/ci.yml/badge.svg)](https://github.com/stephenlclarke/mazewar/actions/workflows/ci.yml)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
-[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=bugs)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
-[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
-[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=coverage)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
-[![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
-[![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
-[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
-[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
-[![Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
-[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
-[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_mazewar&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_mazewar)
 
 Mazewar is a native macOS SwiftUI remake of the retained 1986 Unix/X11 MazeWar source. It uses the original fixed 32×16 Alto maze bitmap, a first-person perspective, top-down position map, scorecard, side peeking, and the source game's one-second shot and scoring rules.
 
